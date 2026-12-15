@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.jpg" alt="disc_ocr logo" width="320">
+</p>
+
 # disc_ocr
 
 Finds CDs/DVDs in flatbed scans, rotates each one upright, and pulls out its text as structured data.
